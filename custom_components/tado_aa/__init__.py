@@ -12,6 +12,7 @@ from homeassistant.core import HomeAssistant
 from .const import DOMAIN
 from .coordinator import TadoAACoordinator
 from .frontend import async_setup_frontend
+from .pii_migration import async_sanitize_entry_and_registry
 
 _LOGGER = logging.getLogger(__name__)
 _MARKETPLACE_CHECKED_KEY = f"{DOMAIN}_marketplace_checked"
@@ -115,6 +116,7 @@ def _async_migrate_mojibake_entities(hass: HomeAssistant, entry: ConfigEntry) ->
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Set up Tado Auto-Assist from a config entry."""
+    await async_sanitize_entry_and_registry(hass, entry, "Tado Auto-Assist")
     hass.data.setdefault(DOMAIN, {})
     _async_migrate_mojibake_entities(hass, entry)
     coordinator = TadoAACoordinator(hass, entry)
