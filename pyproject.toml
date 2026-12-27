@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "ha-tado_aa"
+name = "ha-tado-aa"
 version = "0.1.0"
 description = "Home Assistant Tado Auto-Assist Integration"
 authors = ["FaserF"]

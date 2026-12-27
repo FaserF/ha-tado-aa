@@ -1,4 +1,4 @@
-# AGENTS.md — `FaserF/ha-tado_aa`
+# AGENTS.md — `FaserF/ha-tado-aa`
 
 > Generic engineering, Git safety, exception hygiene, UTF-8, `<= 500` line limits, Late-2026 toolchain standards,
 > and bot identity (`faserf-hermes-agent[bot]`) live centrally in **[`faserf-agy-suite`](https://faserf.github.io/repo-template/docs/agy-suite/)**

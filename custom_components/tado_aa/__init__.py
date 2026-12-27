@@ -60,7 +60,7 @@ async def _async_wait_for_marketplace(hass: HomeAssistant) -> None:
 
 
 async def async_ensure_marketplace_repo(
-    hass: HomeAssistant, repo_full_name: str = "FaserF/ha-tado_aa"
+    hass: HomeAssistant, repo_full_name: str = "FaserF/ha-tado-aa"
 ) -> bool:
     """Ensure the repository is registered in Home Assistant Marketplace (fka HACS)."""
     await _async_wait_for_marketplace(hass)

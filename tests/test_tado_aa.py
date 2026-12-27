@@ -81,10 +81,10 @@ async def test_ensure_marketplace_repo() -> None:
     hass.data = {"marketplace": manager}
 
     assert await async_ensure_marketplace_repo(hass) is True
-    manager.async_register_repository.assert_awaited_once_with("FaserF/ha-tado_aa", "integration")
+    manager.async_register_repository.assert_awaited_once_with("FaserF/ha-tado-aa", "integration")
 
     existing = MagicMock()
-    existing.data.full_name = "FaserF/ha-tado_aa"
+    existing.data.full_name = "FaserF/ha-tado-aa"
     manager.repositories = {"123": existing}
     manager.async_register_repository.reset_mock()
     assert await async_ensure_marketplace_repo(hass) is True
