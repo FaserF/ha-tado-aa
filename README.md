@@ -1,49 +1,44 @@
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=Tado%20Auto-Assist&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Native%20Home%20Assistant%20integration%20replacing%20the%20Tado%20Auto-Assist%20add-on%20%28geofencing%20%26%20o...&descAlignY=68&descSize=18" alt="Tado Auto-Assist Banner" width="100%">
+  <img src="https://opengraph.githubassets.com/1/FaserF/ha-tado_aa" alt="Tado Auto-Assist Banner" width="100%">
 </p>
 <!-- ha-marketplace:exclude-end -->
 
 # Tado Auto-Assist
 
 <!-- ha-marketplace:exclude-start -->
-[![CI](https://github.com/FaserF/ha-tado_aa/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-tado_aa/actions/workflows/ci.yml)
-[![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-tado_aa/latest/tado_aa.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-tado_aa/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/ha-tado_aa/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/ha-tado_aa/actions/workflows/ci.yml)
+[![Downloads](https://img.shields.io/github/downloads/FaserF/ha-tado_aa/latest/tado_aa.zip?label=Downloads&style=flat-square)](https://github.com/FaserF/ha-tado_aa/releases)
 [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-tado_aa?style=flat-square)](https://github.com/FaserF/ha-tado_aa/releases)
-[![License](https://img.shields.io/github/license/FaserF/ha-tado_aa.svg?style=flat-square)](LICENSE)
-[![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-tado_aa&category=integration)
+[![License](https://img.shields.io/github/license/FaserF/ha-tado_aa?style=flat-square)](LICENSE)
+[![Home Assistant Marketplace](https://img.shields.io/badge/HA-Marketplace-blue?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-tado_aa&category=integration)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=tado_aa)
-[![Documentation](https://img.shields.io/badge/docs-Astro_Starlight-blue.svg?style=flat-square)](https://faserf.github.io/ha-tado_aa/)
+[![Documentation](https://img.shields.io/badge/docs-Documentation-blue?style=flat-square)](https://faserf.github.io/ha-tado_aa/)
 <!-- ha-marketplace:exclude-end -->
 
 Native Home Assistant integration replacing the Tado Auto-Assist add-on (geofencing & open-window detection).
 
 ## 🧭 Quick Links
 
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [📖 Docs](https://faserf.github.io/ha-tado_aa/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-tado_aa/issues) |
-| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+[📖 Docs](https://faserf.github.io/ha-tado_aa/) · [🚀 Quickstart](#-quickstart) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/ha-tado_aa/issues) · [🏠 All HA Projects](https://fabiseitz.de/ha) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
 ## 📖 Website, Live Demo & Documentation
 
-> Explore the website & interactive documentation at **[https://faserf.github.io/ha-tado_aa/](https://faserf.github.io/ha-tado_aa/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+> Explore the documentation at **[https://faserf.github.io/ha-tado_aa/](https://faserf.github.io/ha-tado_aa/)** — configuration guides, usage examples, and troubleshooting.
 
 [🛡️ Security](https://faserf.github.io/ha-tado_aa/security/)
 <!-- readme:docs-end -->
 
 <!-- readme:auto-start -->
 
-## 🏗️ Architecture Overview
+## 🏗️ Overview
 
-Native Home Assistant integration replacing the Tado Auto-Assist add-on (geofencing & open-window detection). (`v0.1.0`)
+Native Home Assistant integration replacing the Tado Auto-Assist add-on (geofencing & open-window detection).
 
-- **Type:** `ha-integration`
-- **Repository:** `https://github.com/FaserF/ha-tado_aa`
-- **HA Domain:** `tado_aa` (`cloud_polling`)
+- **Home Assistant Domain:** `tado_aa` (`cloud_polling`)
 
 ## 📋 Prerequisites
 
@@ -52,7 +47,7 @@ Native Home Assistant integration replacing the Tado Auto-Assist add-on (geofenc
 
 ## 🚀 Quickstart
 
-1. Install via **Home Assistant Marketplace (fka HACS)** or copy `custom_components/tado_aa` into your HA `/config/custom_components/`.
+1. Install via **Home Assistant Marketplace** or copy `custom_components/tado_aa` into your HA `/config/custom_components/`.
 2. Restart Home Assistant.
 3. Go to **Settings → Devices & Services → Add Integration** and select **Tado Auto-Assist**.
 
@@ -71,9 +66,9 @@ Native Home Assistant integration replacing the Tado Auto-Assist add-on (geofenc
 | `sentinel_issues_opt_in` | `config:privacy` | `string/auto` | Optional: Share redacted error & diagnostic reports via HA Sentinel |
 | `sentinel_analytics_opt_in` | `config:privacy` | `string/auto` | Optional: Share anonymous usage counters via HA Sentinel |
 
-## 🔗 Automatic FaserF Ecosystem Connectors
+## 🔌 Integrations & Protocols
 
-| Connector | Protocol | Integration |
+| Integration | Protocol | Description |
 | :--- | :--- | :--- |
 | **Home Assistant Supervisor / Core** | `native` | Standardized `faserf-ha-templates` / `faserf-addon-sdk` lifecycle & repairs |
 
@@ -122,14 +117,6 @@ More sponsorship options: [https://github.com/sponsors/FaserF](https://github.co
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
-## 🤖 Autonomous Agent Commands
-
-Interact with `faserf-hermes-agent[bot]` in issues and pull requests:
-
-- `@faserf-hermes-agent review` — Request an on-demand automated code review.
-- `@faserf-hermes-agent resolve` — Request autonomous investigation and bugfix PR generation.
-- `@faserf-hermes-agent help` — Display supported commands and capabilities.
-
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/ha-tado_aa/issues).
