@@ -1,35 +1,35 @@
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
-  <img src="https://opengraph.githubassets.com/1/FaserF/ha-tado_aa" alt="Tado Auto-Assist Banner" width="100%">
+  <img src="https://opengraph.githubassets.com/1/FaserF/ha-tado-aa" alt="Tado Auto-Assist Banner" width="100%">
 </p>
 <!-- ha-marketplace:exclude-end -->
 
 # Tado Auto-Assist
 
 <!-- ha-marketplace:exclude-start -->
-[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/ha-tado_aa/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/ha-tado_aa/actions/workflows/ci.yml)
-[![Downloads](https://img.shields.io/github/downloads/FaserF/ha-tado_aa/latest/tado_aa.zip?label=Downloads&style=flat-square)](https://github.com/FaserF/ha-tado_aa/releases)
-[![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-tado_aa?style=flat-square)](https://github.com/FaserF/ha-tado_aa/releases)
-[![License](https://img.shields.io/github/license/FaserF/ha-tado_aa?style=flat-square)](LICENSE)
-[![Home Assistant Marketplace](https://img.shields.io/badge/HA-Marketplace-blue?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-tado_aa&category=integration)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/ha-tado-aa/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/ha-tado-aa/actions/workflows/ci.yml)
+[![Downloads](https://img.shields.io/github/downloads/FaserF/ha-tado-aa/latest/tado_aa.zip?label=Downloads&style=flat-square)](https://github.com/FaserF/ha-tado-aa/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-tado-aa?style=flat-square)](https://github.com/FaserF/ha-tado-aa/releases)
+[![License](https://img.shields.io/github/license/FaserF/ha-tado-aa?style=flat-square)](LICENSE)
+[![Home Assistant Marketplace](https://img.shields.io/badge/HA-Marketplace-blue?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-tado-aa&category=integration)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=tado_aa)
-[![Documentation](https://img.shields.io/badge/docs-Documentation-blue?style=flat-square)](https://faserf.github.io/ha-tado_aa/)
+[![Documentation](https://img.shields.io/badge/docs-Documentation-blue?style=flat-square)](https://faserf.github.io/ha-tado-aa/)
 <!-- ha-marketplace:exclude-end -->
 
 Native Home Assistant integration replacing the Tado Auto-Assist add-on (geofencing & open-window detection).
 
 ## 🧭 Quick Links
 
-[📖 Docs](https://faserf.github.io/ha-tado_aa/) · [🚀 Quickstart](#-quickstart) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/ha-tado_aa/issues) · [🏠 All HA Projects](https://fabiseitz.de/ha) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
+[📖 Docs](https://faserf.github.io/ha-tado-aa/) · [🚀 Quickstart](#-quickstart) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/ha-tado-aa/issues) · [🏠 All HA Projects](https://faserf.github.io/hassio-addons/store/) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
 ## 📖 Website, Live Demo & Documentation
 
-> Explore the documentation at **[https://faserf.github.io/ha-tado_aa/](https://faserf.github.io/ha-tado_aa/)** — configuration guides, usage examples, and troubleshooting.
+> Explore the documentation at **[https://faserf.github.io/ha-tado-aa/](https://faserf.github.io/ha-tado-aa/)** — configuration guides, usage examples, and troubleshooting.
 
-[🛡️ Security](https://faserf.github.io/ha-tado_aa/security/)
+[🛡️ Security](https://faserf.github.io/ha-tado-aa/security/)
 <!-- readme:docs-end -->
 
 <!-- readme:auto-start -->
@@ -92,14 +92,26 @@ Native Home Assistant integration replacing the Tado Auto-Assist add-on (geofenc
 ### Home Assistant Marketplace (fka HACS) (Recommended)
 
 1. Open **Home Assistant Marketplace** (or **HACS**) in Home Assistant.
-2. Search for **ha-tado_aa** (or add `https://github.com/FaserF/ha-tado_aa` as a custom repository).
+2. Search for **ha-tado-aa** (or add `https://github.com/FaserF/ha-tado-aa` as a custom repository).
 3. Download the integration and restart Home Assistant.
 4. Add the integration via **Settings → Devices & Services → Add Integration** (`tado_aa`).
 
-> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://fabiseitz.de/ha](https://fabiseitz.de/ha)
+> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://faserf.github.io/hassio-addons/store/](https://faserf.github.io/hassio-addons/store/)
 
 <!-- ha-marketplace:exclude-end -->
 <!-- readme:install-end -->
+
+<!-- readme:ecosystem-start -->
+## 🌐 FaserF Ecosystem
+
+This integration works together with these FaserF Home Assistant companions (browse all in the **[Unified HA Store](https://faserf.github.io/hassio-addons/store/)**):
+
+| Companion | Type | Links |
+| :--- | :--- | :--- |
+| **Tado Auto Assist (Deprecated)** — Deprecated Tado Auto-Assist add-on (replaced by this integration) | HA App (Add-on) | [Store Page](https://faserf.github.io/hassio-addons/store/tado_aa/) · [YAML Configurator](https://faserf.github.io/hassio-addons/demo/?addon=tado_aa) · [Open in HA](https://my.home-assistant.io/redirect/supervisor_addon/?addon=605cee21_tado_aa) |
+
+[Store Listing](https://faserf.github.io/hassio-addons/store/ha-tado-aa/) · [Browse All HA Apps & Integrations](https://faserf.github.io/hassio-addons/store/) · [Optional: HA Sentinel Docs](https://faserf.github.io/ha-sentinel/)
+<!-- readme:ecosystem-end -->
 
 <!-- readme:support-start -->
 ## ❤️ Support This Project
@@ -119,7 +131,7 @@ More sponsorship options: [https://github.com/sponsors/FaserF](https://github.co
 <!-- readme:footer-start -->
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/ha-tado_aa/issues).
+Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/ha-tado-aa/issues).
 
 ## 📄 License
 

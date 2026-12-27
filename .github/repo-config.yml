@@ -9,11 +9,11 @@ readme:
   title: Tado Auto-Assist
   tagline: Native Home Assistant integration replacing the Tado Auto-Assist add-on
     (geofencing & open-window detection).
-  docs_url: https://faserf.github.io/ha-tado_aa/
+  docs_url: https://faserf.github.io/ha-tado-aa/
   show_support: true
   show_agent_commands: false
   owner: FaserF
-  repo_name: ha-tado_aa
+  repo_name: ha-tado-aa
   banner:
     mode: github
   quick_links: true

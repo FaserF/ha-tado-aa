@@ -14,6 +14,8 @@ if TYPE_CHECKING:
 _LOGGER = logging.getLogger(__name__)
 SENTINEL_DOMAIN = "ha_sentinel"
 SENTINEL_REPO_URL = "https://github.com/FaserF/ha-sentinel"
+SENTINEL_DOCS_URL = "https://faserf.github.io/ha-sentinel/"
+HA_STORE_URL = "https://faserf.github.io/hassio-addons/store/"
 CONF_SENTINEL_ISSUES_OPT_IN = "sentinel_issues_opt_in"
 CONF_SENTINEL_ANALYTICS_OPT_IN = "sentinel_analytics_opt_in"
 _NOTIFIED_KEY = "_ha_sentinel_notified_domains"
@@ -34,7 +36,9 @@ def is_ha_sentinel_installed(hass: Any) -> bool:
             if ce_mgr.async_entries(SENTINEL_DOMAIN):
                 return True
         if cfg is not None and hasattr(cfg, "path"):
-            manifest = Path(cfg.path("custom_components")) / SENTINEL_DOMAIN / "manifest.json"
+            manifest = (
+                Path(cfg.path("custom_components")) / SENTINEL_DOMAIN / "manifest.json"
+            )
             if manifest.is_file():
                 return True
     except (AttributeError, LookupError, OSError, RuntimeError, TypeError):
@@ -42,7 +46,9 @@ def is_ha_sentinel_installed(hass: Any) -> bool:
     return False
 
 
-def default_anonymous_counters(_hass: HomeAssistant, entries: list[ConfigEntry]) -> dict[str, Any]:
+def default_anonymous_counters(
+    _hass: HomeAssistant, entries: list[ConfigEntry]
+) -> dict[str, Any]:
     """Return strictly anonymous integration-level counters (zero secrets/PII)."""
     return {
         "configured_entries": len(entries),
@@ -53,7 +59,8 @@ async def async_register_with_ha_sentinel(
     hass: HomeAssistant,
     entry: ConfigEntry,
     *,
-    counters_fn: Callable[[HomeAssistant, list[ConfigEntry]], dict[str, Any]] | None = None,
+    counters_fn: Callable[[HomeAssistant, list[ConfigEntry]], dict[str, Any]]
+    | None = None,
 ) -> None:
     """Trigger HA Sentinel discovery once per domain; safe no-op if unavailable."""
     from homeassistant.config_entries import SOURCE_INTEGRATION_DISCOVERY
@@ -110,7 +117,9 @@ __all__ = [
     "CONF_SENTINEL_ANALYTICS_OPT_IN",
     "CONF_SENTINEL_ISSUES_OPT_IN",
     "SENTINEL_DOMAIN",
+    "SENTINEL_DOCS_URL",
     "SENTINEL_REPO_URL",
+    "HA_STORE_URL",
     "async_register_with_ha_sentinel",
     "default_anonymous_counters",
     "is_ha_sentinel_installed",

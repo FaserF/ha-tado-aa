@@ -19,10 +19,10 @@
     "http",
     "panel_custom"
   ],
-  "documentation": "https://faserf.github.io/ha-tado_aa/",
+  "documentation": "https://faserf.github.io/ha-tado-aa/",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/FaserF/ha-tado_aa/issues",
+  "issue_tracker": "https://github.com/FaserF/ha-tado-aa/issues",
   "quality_scale": "silver",
   "requirements": [
     "python-tado>=0.18.0"
