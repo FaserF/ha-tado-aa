@@ -11,6 +11,13 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 
+try:
+    from homeassistant.helpers.update_coordinator import (  # type: ignore[attr-defined]
+        UpdateFailedUnreachable,
+    )
+except ImportError:
+    UpdateFailedUnreachable = UpdateFailed  # type: ignore[misc, assignment]
+
 from .const import (
     CONF_AUTO_ASSIST_ENABLED,
     CONF_CHECK_INTERVAL,
@@ -226,4 +233,4 @@ class TadoAACoordinator(DataUpdateCoordinator[dict[str, Any]]):
         try:
             return await self.hass.async_add_executor_job(self._run_all_sync)
         except Exception as err:
-            raise UpdateFailed(f"Tado Auto-Assist update failed: {err}") from err
+            raise UpdateFailedUnreachable(f"Tado Auto-Assist update failed: {err}") from err

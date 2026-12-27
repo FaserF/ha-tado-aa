@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import hashlib
 import inspect
 from pathlib import Path
@@ -66,12 +67,10 @@ async def async_register_ha_panel(
         "config_panel_domain": domain,
         "handle_safe_area": True,
     }
-    try:
+    with contextlib.suppress(TypeError, ValueError):
         sig = inspect.signature(panel_custom.async_register_panel)
         if not any(p.kind == inspect.Parameter.VAR_KEYWORD for p in sig.parameters.values()):
             kwargs = {k: v for k, v in kwargs.items() if k in sig.parameters}
-    except (TypeError, ValueError):
-        pass
 
     if url_path in hass.data.get("frontend_panels", {}):
         frontend.async_remove_panel(hass, url_path, warn_if_unknown=False)

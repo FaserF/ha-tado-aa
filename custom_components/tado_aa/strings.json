@@ -12,6 +12,15 @@
           "enable_temp_limit": "Enforce min/max temperature limits",
           "check_interval": "Check interval (seconds)",
           "auto_assist_enabled": "Enable Auto-Assist (geofencing & open window)"
+        },
+        "data_description": {
+          "username": "Email address of your Tado account.",
+          "password": "Password for your Tado account.",
+          "min_temp": "Lower target temperature bound (°C) enforced when limits are enabled.",
+          "max_temp": "Upper target temperature bound (°C) enforced when limits are enabled.",
+          "enable_temp_limit": "Automatically clamp zone target temperatures between min and max.",
+          "check_interval": "Seconds between Tado Auto-Assist checks (minimum 10 seconds).",
+          "auto_assist_enabled": "Enable automated geofencing and open-window actions."
         }
       },
       "mfa": {
@@ -25,6 +34,11 @@
           "privacy_accepted": "I understand and accept this data processing",
           "sentinel_issues_opt_in": "Optional: Share redacted error & diagnostic reports via HA Sentinel",
           "sentinel_analytics_opt_in": "Optional: Share anonymous usage counters via HA Sentinel"
+        },
+        "data_description": {
+          "privacy_accepted": "Confirm that you understand how this integration processes data locally and with the configured upstream service.",
+          "sentinel_issues_opt_in": "Optional: send redacted diagnostics and error reports to HA Sentinel to help detect bugs early.",
+          "sentinel_analytics_opt_in": "Optional: send anonymous, aggregated usage counters to HA Sentinel (no personal data)."
         }
       }
     },
@@ -72,8 +86,18 @@
             "description": "Optional GitHub API token for higher rate limits (5,000 req/h). If HA Sentinel is installed and connected to GitHub, it is used automatically.",
             "data": {
               "github_token": "GitHub Personal Access Token (optional override)"
+            },
+            "data_description": {
+              "github_token": "Optional GitHub token to raise API rate limits for integration self-update checks."
             }
           }
+        },
+        "data_description": {
+          "min_temp": "Lower target temperature bound (°C) enforced when limits are enabled.",
+          "max_temp": "Upper target temperature bound (°C) enforced when limits are enabled.",
+          "enable_temp_limit": "Automatically clamp zone target temperatures between min and max.",
+          "check_interval": "Seconds between Tado Auto-Assist checks (minimum 10 seconds).",
+          "auto_assist_enabled": "Enable automated geofencing and open-window actions."
         }
       }
     }
@@ -115,6 +139,10 @@
             "data": {
               "import_data": "Import configuration & accounts from add-on",
               "stop_addon": "Stop legacy add-on after migration"
+            },
+            "data_description": {
+              "import_data": "Copy existing configuration and account settings from the legacy add-on.",
+              "stop_addon": "Stop the legacy add-on after migration to avoid duplicate polling."
             }
           }
         }
