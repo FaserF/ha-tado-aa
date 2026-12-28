@@ -27,5 +27,5 @@
   "requirements": [
     "python-tado>=0.18.0"
   ],
-  "version": "1.1.4"
+  "version": "0.1.0"
 }
